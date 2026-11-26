@@ -1,7 +1,7 @@
 (()=>{
 const root=document.getElementById("Polo")||document,K="Polo-v2",$=id=>root.querySelector("#"+id),lim=n=>Math.max(0,Math.min(100,n));
 const ST=["hambre","energia","diversion","limpieza"],TICK=4000;
-const COMIDA=[["Pescado",0,5,0,"🐟"],["Salmón",100,20,5,"🍣"],["Helado",150,25,20,"🍦"],["Frutillas",200,30,10,"🍓"],["Camarones",250,35,8,"🦐"],["Torta",300,50,30,"🍰"]];
+const COMIDA=[["Pescado",1,5,0,"🐟"],["Salmón",110,20,5,"🍣"],["Helado",50,25,20,"🍦"],["Frutillas",80,30,10,"🍓"],["Camarones",200,35,8,"🦐"],["Torta",180,50,30,"🍰"]];
 const ROPA={gorro:["🧢","Gorro",3],bufanda:["🧣","Bufanda",5],lentes:["🕶️","Lentes",7],
   mono:["🎀","Moño",4],auriculares:["🎧","Auriculares",6],galera:["🎩","Galera",8],
   remera:["👕","Remera",9],corona:["👑","Corona",10],capa:["🦸","Capa",12]};
